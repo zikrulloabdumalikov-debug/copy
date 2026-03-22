@@ -1,6 +1,6 @@
 import React from 'react'
 
-export const Input = React.forwardRef(({
+const Input = React.forwardRef(({
   label,
   error,
   helperText,
@@ -51,7 +51,7 @@ export const Input = React.forwardRef(({
 
 Input.displayName = 'Input'
 
-export const Select = React.forwardRef(({
+const Select = React.forwardRef(({
   label,
   error,
   helperText,
@@ -106,7 +106,7 @@ export const Select = React.forwardRef(({
 
 Select.displayName = 'Select'
 
-export const Textarea = React.forwardRef(({
+const Textarea = React.forwardRef(({
   label,
   error,
   helperText,
@@ -157,4 +157,5 @@ export const Textarea = React.forwardRef(({
 
 Textarea.displayName = 'Textarea'
 
+export { Input, Select, Textarea }
 export default Input

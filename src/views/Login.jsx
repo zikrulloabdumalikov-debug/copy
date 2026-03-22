@@ -3,7 +3,7 @@ import useAuth from '../hooks/useAuth'
 import Input from '../components/Input'
 import Button from '../components/Button'
 
-export const Login = ({ setCurrentView, showToast }) => {
+const Login = ({ setCurrentView, showToast }) => {
   const { login, loading, error } = useAuth()
   const [formData, setFormData] = useState({ email: '', password: '' })
   const [formError, setFormError] = useState({})
@@ -97,4 +97,5 @@ export const Login = ({ setCurrentView, showToast }) => {
   )
 }
 
+export { Login }
 export default Login

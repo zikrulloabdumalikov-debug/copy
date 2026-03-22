@@ -10,7 +10,7 @@ import About from './views/About'
 import Cabinet from './views/Cabinet'
 import useAuth from './hooks/useAuth'
 
-export const App = () => {
+const App = () => {
   const [currentView, setCurrentView] = useState('home')
   const [toasts, setToasts] = useState([])
   const [chatbotOpen, setChatbotOpen] = useState(false)

@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import Button from '../components/Button'
 
-export const Services = ({ setCurrentView, showToast }) => {
+const Services = ({ setCurrentView, showToast }) => {
   const [selectedService, setSelectedService] = useState(null)
 
   const services = [
@@ -182,4 +182,5 @@ export const Services = ({ setCurrentView, showToast }) => {
   )
 }
 
+export { Services }
 export default Services

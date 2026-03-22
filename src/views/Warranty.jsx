@@ -3,7 +3,7 @@ import { Select, Input } from '../components/Input'
 import Button from '../components/Button'
 import useFirestore from '../hooks/useFirestore'
 
-export const Warranty = ({ setCurrentView, showToast }) => {
+const Warranty = ({ setCurrentView, showToast }) => {
   const [step, setStep] = useState(1)
   const [formData, setFormData] = useState({
     vin: '',
@@ -259,4 +259,5 @@ export const Warranty = ({ setCurrentView, showToast }) => {
   )
 }
 
+export { Warranty }
 export default Warranty

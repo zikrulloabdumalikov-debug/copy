@@ -4,7 +4,7 @@ import useFirestore from '../hooks/useFirestore'
 import Button from '../components/Button'
 import Input from '../components/Input'
 
-export const Cabinet = ({ setCurrentView, showToast }) => {
+const Cabinet = ({ setCurrentView, showToast }) => {
   const { user, logout } = useAuth()
   const { documents: cars, subscribe, addDocument, deleteDocument } = useFirestore('cars')
   const [activeTab, setActiveTab] = useState('overview')
@@ -264,4 +264,5 @@ export const Cabinet = ({ setCurrentView, showToast }) => {
   )
 }
 
+export { Cabinet }
 export default Cabinet

@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react'
 import Button from './Button'
 import Input from './Input'
 
-export const Chatbot = ({ isOpen, onClose }) => {
+const Chatbot = ({ isOpen, onClose }) => {
   const [messages, setMessages] = useState([
     {
       id: 1,
@@ -159,4 +159,5 @@ export const Chatbot = ({ isOpen, onClose }) => {
   )
 }
 
+export { Chatbot }
 export default Chatbot

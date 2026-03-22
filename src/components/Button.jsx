@@ -1,6 +1,6 @@
 import React from 'react'
 
-export const Button = ({
+const Button = ({
   children,
   variant = 'primary',
   size = 'md',
@@ -59,4 +59,5 @@ export const Button = ({
   )
 }
 
+export { Button }
 export default Button

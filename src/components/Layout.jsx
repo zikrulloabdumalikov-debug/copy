@@ -2,7 +2,7 @@ import React from 'react'
 import Navbar from './Navbar'
 import { ToastContainer } from './Toast'
 
-export const Layout = ({ children, currentView, setCurrentView, toasts, removeToast }) => {
+const Layout = ({ children, currentView, setCurrentView, toasts, removeToast }) => {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <Navbar currentView={currentView} setCurrentView={setCurrentView} />
@@ -55,4 +55,5 @@ export const Layout = ({ children, currentView, setCurrentView, toasts, removeTo
   )
 }
 
+export { Layout }
 export default Layout

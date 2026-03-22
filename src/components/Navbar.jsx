@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import useAuth from '../hooks/useAuth'
 
-export const Navbar = ({ currentView, setCurrentView }) => {
+const Navbar = ({ currentView, setCurrentView }) => {
   const { user, logout, isAuthenticated } = useAuth()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
@@ -142,4 +142,5 @@ export const Navbar = ({ currentView, setCurrentView }) => {
   )
 }
 
+export { Navbar }
 export default Navbar

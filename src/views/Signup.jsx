@@ -3,7 +3,7 @@ import useAuth from '../hooks/useAuth'
 import Input from '../components/Input'
 import Button from '../components/Button'
 
-export const Signup = ({ setCurrentView, showToast }) => {
+const Signup = ({ setCurrentView, showToast }) => {
   const { register, loading, error } = useAuth()
   const [formData, setFormData] = useState({
     email: '',
@@ -140,4 +140,5 @@ export const Signup = ({ setCurrentView, showToast }) => {
   )
 }
 
+export { Signup }
 export default Signup

@@ -3,7 +3,7 @@ import Input, { Textarea } from '../components/Input'
 import Button from '../components/Button'
 import { notifyNewLead } from '../utils/telegram'
 
-export const About = ({ setCurrentView, showToast }) => {
+const About = ({ setCurrentView, showToast }) => {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -189,4 +189,5 @@ export const About = ({ setCurrentView, showToast }) => {
   )
 }
 
+export { About }
 export default About

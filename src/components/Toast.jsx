@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 
-export const Toast = ({ message, type = 'info', duration = 3000, onClose }) => {
+const Toast = ({ message, type = 'info', duration = 3000, onClose }) => {
   useEffect(() => {
     const timer = setTimeout(() => {
       if (onClose) onClose()
@@ -10,10 +10,10 @@ export const Toast = ({ message, type = 'info', duration = 3000, onClose }) => {
   }, [duration, onClose])
 
   const bgColor = {
-    success: 'bg-green-600',
-    error: 'bg-red-600',
-    info: 'bg-blue-600',
-    warning: 'bg-yellow-600',
+    success: 'bg-success',
+    error: 'bg-error',
+    info: 'bg-accent',
+    warning: 'bg-warning',
   }[type]
 
   return (
@@ -23,7 +23,7 @@ export const Toast = ({ message, type = 'info', duration = 3000, onClose }) => {
   )
 }
 
-export const ToastContainer = ({ toasts, removeToast }) => {
+const ToastContainer = ({ toasts, removeToast }) => {
   return (
     <div className="fixed bottom-4 right-4 z-50 space-y-2">
       {toasts.map(toast => (
@@ -39,4 +39,5 @@ export const ToastContainer = ({ toasts, removeToast }) => {
   )
 }
 
+export { Toast, ToastContainer }
 export default Toast
